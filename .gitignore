@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+
+# Runtime artifacts
+webex_cert_inventory.csv
+webex_cert_state.json
